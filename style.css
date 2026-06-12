@@ -26,6 +26,12 @@ body{
     list-style: none;
 }
 
+.btn{
+    padding: 10px;
+    background-color: red;
+    border-radius: 20px;
+}
+
 
 
 .sec1{
@@ -86,9 +92,31 @@ body{
     font-size: x-large;
 }
 
+/* for mobile */
 
-@media screen and (max-witdh: 600px) {
-    header{
-        
+@media screen and (max-width: 600px ) {
+    .header{
+        display: flex;
+        justify-content: space-between;
     }
+    ul li{
+        display: none;
+    }
+    
+    .sec3{
+        display: flex;
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    .left-box{
+        width: 100%;
+    }
+    .right-box{
+        width: 100%;
+    }
+   .right-box div{
+    text-align: center;
+    margin: 0px;
+    padding: 60px 0px 60px 0px;
+   }
 }
